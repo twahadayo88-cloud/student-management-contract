@@ -1,6 +1,6 @@
 # 🎓 Student Management Smart Contract
 
-![Solidity](https://img.shields.io/badge/Solidity-^0.8.0-363636?logo=solidity)
+![Solidity](https://img.shields.io/badge/Solidity-^0.8.26-363636?logo=solidity)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 A simple and beginner-friendly Solidity smart contract for managing student records on the blockchain.
